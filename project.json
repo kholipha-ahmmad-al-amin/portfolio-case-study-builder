@@ -1,0 +1,8 @@
+{
+  "category": "web",
+  "name": "portfolio-case-study-builder",
+  "title": "Portfolio Case Study Builder",
+  "description": "A structured editor for publishing professional case studies.",
+  "stack": "React, TypeScript, Tailwind CSS",
+  "kind": "python"
+}
